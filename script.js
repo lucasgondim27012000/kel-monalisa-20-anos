@@ -1,7 +1,7 @@
 /* ===== Configuração de rastreamento =====
    Cole aqui o ID do Pixel da Meta quando tiver (ex.: "123456789012345").
    Deixando vazio, a página funciona normalmente, só sem o pixel. */
-var META_PIXEL_ID = "";
+var META_PIXEL_ID = "488958037095675";
 
 (function () {
   /* ---- Meta Pixel (opcional) ---- */
